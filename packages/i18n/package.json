@@ -1,0 +1,2 @@
+{ "name": "@vyaparsarthii/i18n", "version": "1.0.0", "private": true,
+  "exports": { "./en": "./messages/en.json", "./hi": "./messages/hi.json", "./mr": "./messages/mr.json" } }

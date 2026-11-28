@@ -1,0 +1,23 @@
+# secrets and sensitive data
+.env
+*.env
+.env.local
+.env.*.local
+shops_dump.json
+*.pem
+*.key
+secrets/
+!.env.example
+
+# build / deps
+node_modules/
+__pycache__/
+*.pyc
+.next/
+dist/
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+*.tsbuildinfo
+next-env.d.ts
